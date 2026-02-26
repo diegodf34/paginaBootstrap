@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego Delgado | Desarrollador Web</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-dark text-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black sticky-top shadow-sm border-bottom border-secondary">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">&lt;Diego.Dev/&gt;</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experiencia">Experiencia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portafolio">Portafolio</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-primary text-white ms-lg-3 px-3" href="#contacto">Contactar</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section py-5 mb-5 d-flex align-items-center">
+        <div class="container text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-7 mb-4 mb-md-0">
+                    <span class="badge bg-primary mb-2 py-2 px-3">Full Stack Developer en formación</span>
+                    <h1 class="display-3 fw-bold mt-2">Hola, soy <span class="text-primary">Diego Delgado</span></h1>
+                    <p class="lead text-secondary my-4">Estudiante de 2º de Desarrollo de Aplicaciones Web (DAW) en el I.E.S. Domenico Scarlatti. Apasionado por crear soluciones eficientes y escalables mediante código limpio.</p>
+                    <div class="d-flex gap-3 justify-content-center justify-content-md-start">
+                        <a href="#portafolio" class="btn btn-primary btn-lg"><i class="bi bi-briefcase me-2"></i>Ver Proyectos</a>
+                        <a href="https://github.com/diegodf34" target="_blank" class="btn btn-outline-light btn-lg"><i class="bi bi-github me-2"></i>GitHub</a>
+                    </div>
+                </div>
+                <div class="col-md-5 text-center">
+                    <div class="foto-container position-relative d-inline-block">
+                        <img src="foto.png" alt="Retrato de Diego Delgado" class="foto-perfil img-fluid rounded-circle shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <div class="row mb-5" id="sobre-mi">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <section class="h-100 card bg-custom-dark border-secondary shadow-sm card-hover">
+                    <div class="card-body p-4">
+                        <h2 class="h4 text-primary mb-3"><i class="bi bi-person-fill me-2"></i>Sobre mí</h2>
+                        <p class="text-secondary">Soy un apasionado de la tecnología y la programación, actualmente en mi último año de formación técnica. Me especializo en resolver problemas complejos y transformar ideas en aplicaciones web funcionales y responsivas. Busco mi primera oportunidad profesional para aportar valor y seguir creciendo.</p>
+                    </div>
+                </section>
+            </div>
+            
+            <div class="col-lg-6" id="experiencia">
+                <section class="h-100 card bg-custom-dark border-secondary shadow-sm card-hover">
+                    <div class="card-body p-4">
+                        <h2 class="h4 text-primary mb-3"><i class="bi bi-journal-bookmark-fill me-2"></i>Educación y Trayectoria</h2>
+                        <ul class="list-group list-group-flush bg-transparent">
+                            <li class="list-group-item bg-transparent text-light border-secondary px-0">
+                                <strong class="d-block text-white">Prácticas en empresa (FCT)</strong>
+                                <span class="text-secondary small">Próximamente - Desarrollo Web</span>
+                            </li>
+                            <li class="list-group-item bg-transparent text-light border-secondary px-0">
+                                <strong class="d-block text-white">CFGS Desarrollo de Aplicaciones Web</strong>
+                                <span class="text-secondary small">2023 - Actualidad | I.E.S. Domenico Scarlatti</span>
+                            </li>
+                            <li class="list-group-item bg-transparent text-light border-secondary px-0">
+                                <strong class="d-block text-white">Desarrollador Web Freelance</strong>
+                                <span class="text-secondary small">Proyectos propios y colaboraciones</span>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <section id="habilidades" class="mb-5 card bg-custom-dark border-secondary shadow-sm card-hover">
+            <div class="card-body p-4">
+                <h2 class="h4 text-primary text-center mb-4"><i class="bi bi-lightning-charge-fill me-2"></i>Mi Stack Tecnológico</h2>
+                <div class="row text-center">
+                    <div class="col-md-4 mb-4">
+                        <h3 class="h6 text-uppercase text-secondary mb-3">Frontend</h3>
+                        <span class="badge rounded-pill bg-light text-dark fs-6 m-1">HTML5</span>
+                        <span class="badge rounded-pill bg-light text-dark fs-6 m-1">CSS3</span>
+                        <span class="badge rounded-pill bg-light text-dark fs-6 m-1">JavaScript</span>
+                        <span class="badge rounded-pill bg-light text-dark fs-6 m-1">Bootstrap</span>
+                        <span class="badge rounded-pill bg-light text-dark fs-6 m-1">React / Vue</span>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <h3 class="h6 text-uppercase text-secondary mb-3">Backend</h3>
+                        <span class="badge rounded-pill bg-primary fs-6 m-1">PHP</span>
+                        <span class="badge rounded-pill bg-primary fs-6 m-1">Java</span>
+                        <span class="badge rounded-pill bg-primary fs-6 m-1">Node.js</span>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <h3 class="h6 text-uppercase text-secondary mb-3">Bases de Datos & Herramientas</h3>
+                        <span class="badge rounded-pill bg-success fs-6 m-1">MySQL</span>
+                        <span class="badge rounded-pill bg-success fs-6 m-1">MongoDB</span>
+                        <span class="badge rounded-pill bg-danger fs-6 m-1">Git / GitHub</span>
+                        <span class="badge rounded-pill bg-danger fs-6 m-1">Docker</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portafolio" class="mb-5">
+            <h2 class="h4 text-primary text-center mb-4"><i class="bi bi-collection-fill me-2"></i>Proyectos Destacados</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card bg-custom-dark border-secondary h-100 card-hover">
+                        <div class="card-body">
+                            <h3 class="h5 card-title text-white">Gestión de Tareas</h3>
+                            <p class="card-text text-secondary">Aplicación web completa con sistema de login, CRUD de tareas y roles de usuario.</p>
+                            <div class="mt-auto">
+                                <span class="badge bg-secondary mb-2">PHP</span>
+                                <span class="badge bg-secondary mb-2">MySQL</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-secondary">
+                            <a href="#" class="text-primary text-decoration-none"><i class="bi bi-github me-1"></i> Ver código</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card bg-custom-dark border-secondary h-100 card-hover">
+                        <div class="card-body">
+                            <h3 class="h5 card-title text-white">Clon de E-commerce</h3>
+                            <p class="card-text text-secondary">Interfaz de tienda online interactiva con carrito de compras funcional y diseño responsive.</p>
+                            <div class="mt-auto">
+                                <span class="badge bg-secondary mb-2">HTML/CSS</span>
+                                <span class="badge bg-secondary mb-2">JS Vanilla</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-secondary">
+                            <a href="#" class="text-primary text-decoration-none"><i class="bi bi-github me-1"></i> Ver código</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card bg-custom-dark border-secondary h-100 card-hover">
+                        <div class="card-body">
+                            <h3 class="h5 card-title text-white">API REST Películas</h3>
+                            <p class="card-text text-secondary">Backend desarrollado para servir datos de películas, gestionando rutas y endpoints protegidos.</p>
+                            <div class="mt-auto">
+                                <span class="badge bg-secondary mb-2">Node.js</span>
+                                <span class="badge bg-secondary mb-2">Express</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-secondary">
+                            <a href="#" class="text-primary text-decoration-none"><i class="bi bi-github me-1"></i> Ver código</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contacto" class="bg-black border-top border-secondary pt-5 pb-3">
+        <div class="container text-center">
+            <h2 class="h3 text-white mb-4">¿Hablamos sobre tu próximo proyecto?</h2>
+            
+            <div class="d-flex justify-content-center gap-4 mb-5">
+                <a href="mailto:diegodf2129@gmail.com" class="text-secondary fs-2 contact-icon" title="Enviar Email"><i class="bi bi-envelope-at-fill"></i></a>
+                <a href="https://www.linkedin.com/in/diego-delgado-686725303" target="_blank" class="text-secondary fs-2 contact-icon" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="https://github.com/diegodf34" target="_blank" class="text-secondary fs-2 contact-icon" title="GitHub"><i class="bi bi-github"></i></a>
+            </div>
+            
+            <p class="text-muted small mb-0">&copy; 2026 Diego Delgado Fernandez. Construido con <i class="bi bi-heart-fill text-primary"></i> y Bootstrap. I.E.S. Domenico Scarlatti[cite: 39, 40, 41, 261, 262, 263].</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

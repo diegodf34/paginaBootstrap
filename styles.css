@@ -1,0 +1,76 @@
+/* * Hoja de Estilos Personalizada - Diego Delgado 
+ * Extiende y adapta los componentes base de Bootstrap 5.
+ */
+
+/* =========================================
+   VARIABLES Y COMPORTAMIENTO GENERAL
+========================================= */
+html {
+    scroll-behavior: smooth; /* Desplazamiento suave al pulsar enlaces del menú */
+}
+
+body {
+    background-color: #0d1117 !important; /* Tono oscuro profundo estilo GitHub Dark */
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* =========================================
+   COLORES PERSONALIZADOS
+========================================= */
+.bg-custom-dark {
+    background-color: #161b22 !important; /* Fondo sutil para tarjetas */
+}
+
+.text-primary {
+    color: #3b82f6 !important; /* Azul eléctrico profesional */
+}
+
+/* =========================================
+   CABECERA (HERO SECTION)
+========================================= */
+.hero-section {
+    min-height: 70vh; /* Ocupa al menos el 70% de la pantalla */
+    background: radial-gradient(circle at top right, rgba(59, 130, 246, 0.15), transparent 40%);
+}
+
+.foto-perfil {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border: 4px solid #3b82f6; /* Borde con el color primario */
+    padding: 5px; /* Crea un efecto de anillo */
+    background-color: #161b22;
+    transition: transform 0.4s ease-in-out;
+}
+
+.foto-perfil:hover {
+    transform: scale(1.05); /* Efecto zoom muy sutil al pasar el ratón */
+}
+
+/* =========================================
+   EFECTOS EN TARJETAS Y ENLACES
+========================================= */
+.card-hover {
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px); /* Eleva la tarjeta */
+    border-color: #3b82f6 !important; /* Borde azul al hacer hover */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Transición suave para los iconos de contacto del footer */
+.contact-icon {
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.contact-icon:hover {
+    color: #3b82f6 !important;
+    transform: translateY(-3px);
+}
+
+/* Ajustes de tipografía secundaria */
+.text-secondary {
+    color: #8b949e !important; 
+}
